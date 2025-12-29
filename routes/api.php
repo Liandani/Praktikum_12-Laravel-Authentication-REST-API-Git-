@@ -14,3 +14,6 @@ Route::get('/products/{id}', [ProductsController::class, 'show']);
 Route::post('/products', [ProductsController::class, 'store']);
 Route::put('/products/{id}', [ProductsController::class, 'update']);
 Route::delete('/products/{id}', [ProductsController::class, 'destroy']);
+
+//ini adalah route login
+Route::post('/login', [ProductsController::class, 'login']); //contoh
